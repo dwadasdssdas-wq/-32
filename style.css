@@ -1,0 +1,109 @@
+/* Базовые стили */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f4f0f8;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Контейнер */
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+h1 {
+    color: #6a0dad; /* Наш фиолетовый */
+    margin-top: 0;
+}
+
+p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Поле ввода */
+#prompt-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e0d0eb;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box; /* Важно для padding */
+    margin-bottom: 15px;
+}
+
+#prompt-input:focus {
+    border-color: #6a0dad;
+    outline: none;
+    box-shadow: 0 0 8px rgba(106, 13, 173, 0.2);
+}
+
+/* Кнопка */
+#generate-button {
+    background-color: #6a0dad;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    width: 100%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#generate-button:hover {
+    background-color: #550a8a;
+}
+
+#generate-button:disabled {
+    background-color: #c8b6d8;
+    cursor: not-allowed;
+}
+
+/* Картинка-результат */
+#result-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 8px;
+    margin-top: 20px;
+    border: 1px solid #eee;
+}
+
+/* Тот самый лоадер "Погодь..." */
+#loader {
+    margin-top: 20px;
+    color: #6a0dad;
+}
+
+.spinner {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #6a0dad;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 10px auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.hidden {
+    display: none;
+}

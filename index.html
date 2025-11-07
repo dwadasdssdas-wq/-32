@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Генератор</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Фиолетовый AI 🔮</h1>
+        <p>Опиши, что хочешь нарисовать. Только на английском, так нейронка понимает лучше.</p>
+        
+        <input type="text" id="prompt-input" placeholder="Например: a purple cat in a spaceship...">
+        <button id="generate-button">Создать</button>
+        
+        <div id="loader" class="hidden">
+            <div class="spinner"></div>
+            <p>Погодь, решается...</p>
+        </div>
+        
+        <div id="result-image">
+            </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
